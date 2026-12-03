@@ -1,0 +1,1 @@
+{"description":"Fridge Raid Breakfast entry: one pan, smoky beans and eggs on toast, about 35 g protein in 10 minutes.","engines":{"node":">=22"},"name":"fridge-raid-breakfast-recipe","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
